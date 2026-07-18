@@ -1,0 +1,18 @@
+[
+  {
+    "execute": "Y",
+    "email": "Gaurav.gaurav113@gmail.com",
+    "password" : "Abcd1234",
+    "productName" : "ZARA"
+  },
+
+
+  {
+    "execute": "N",
+    "email": "Gg56097@gmail.com",
+    "password": "Abcd1234",
+    "productName" : "IPHONE 13 PRO"
+  }
+
+
+]

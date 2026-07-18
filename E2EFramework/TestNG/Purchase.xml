@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel = "tests" name="All Test Suite">
+
+    <!--to run the tests which are clubbed by groups, thread count to limit the parallel test methods running inside the class,Avoid mixing <groups> and <methods> in the same <test> unless you have a very specific reason, because it can lead to confusing behavior.  -->
+    <groups>
+        <run>
+            <include name="Purchase"/>
+        </run>
+    </groups>
+    
+    <test thread-count="5" verbose="2" preserve-order="true" name="Submit Order Test">
+        <classes>
+            <class name="E2ESeleniumFramework.resusablecomponents.StandAloneTest">
+            </class>
+        </classes>
+    </test>
+
+    <test thread-count="5" verbose="2" preserve-order="true" name="Error Validation Test">
+        <classes>
+            <class name="E2ESeleniumFramework.resusablecomponents.ErrorValidations">
+            </class>
+        </classes>
+    </test>
+</suite>
