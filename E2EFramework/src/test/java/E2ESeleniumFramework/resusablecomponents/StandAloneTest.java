@@ -32,6 +32,8 @@ public class StandAloneTest extends TestComponents {
         OrdersPage ordersPage = new OrdersPage(driver);
         ordersPage.Ordering();
         ordersPage.OrderHistoryPage();
+        System.out.println("Writing this new line so as to commit to stg then push then other person will retrieve/pull it");
+
 
     }
 
