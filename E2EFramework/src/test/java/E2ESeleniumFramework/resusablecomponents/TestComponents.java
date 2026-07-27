@@ -82,6 +82,8 @@ public class TestComponents {
         // 4. Copy the file from temporary source to destination folder
         File file = new File(destinationPath);
         FileUtils.copyFile(source, file);
+        System.out.println("Writing this 4 new line so as to commit to stg then push then other person will retrieve/pull it");
+
 
         // 5. Return the exact absolute path for Extent Reports to look up
         return destinationPath;
