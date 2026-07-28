@@ -83,7 +83,7 @@ public class StandAloneTest extends TestComponents {
         System.out.println("Writing this 1 new line so as to commit to stg then push then other person will retrieve/pull it");
         System.out.println("Writing this 2 new line so as to commit to stg then push then other person will retrieve/pull it");
         System.out.println("Writing this 3 new line so as to commit to stg then push then other person will retrieve/pull it");
-
+        System.out.println("adding new line here for merging");
     }
 
 
