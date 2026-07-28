@@ -86,6 +86,18 @@ public class StandAloneTest extends TestComponents {
         System.out.println("adding new line here for merging");
     }
 
+    @Test
+    public void github2Changes()
+    {
+        System.out.println("Today merging into newly create develop branch and then pulling and pushing code into it");
+        System.out.println("Writing this new line so as to commit to stg then push then other person will retrieve/pull it");
+        System.out.println("Writing this 1 new line so as to commit to stg then push then other person will retrieve/pull it");
+        System.out.println("Writing this 2 new line so as to commit to stg then push then other person will retrieve/pull it");
+        System.out.println("Writing this 3 new line so as to commit to stg then push then other person will retrieve/pull it");
+        System.out.println("adding new line here for merging");
+        System.out.println("adding more files to merge between branches");
+    }
+
 
     //Login POM
     //ProductCatalogue productCatalogue = new ProductCatalogue(driver);//by using this method of writing different modules outside and calling them here will make us write new objects for each one of them, so we can write the new objects or return the next screen inside that module only like after landing page products catalogue can be written
