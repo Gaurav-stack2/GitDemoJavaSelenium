@@ -32,11 +32,6 @@ public class StandAloneTest extends TestComponents {
         OrdersPage ordersPage = new OrdersPage(driver);
         ordersPage.Ordering();
         ordersPage.OrderHistoryPage();
-        System.out.println("Writing this new line so as to commit to stg then push then other person will retrieve/pull it");
-        System.out.println("Writing this 1 new line so as to commit to stg then push then other person will retrieve/pull it");
-        System.out.println("Writing this 2 new line so as to commit to stg then push then other person will retrieve/pull it");
-        System.out.println("Writing this 3 new line so as to commit to stg then push then other person will retrieve/pull it");
-
 
     }
 
@@ -64,6 +59,8 @@ public class StandAloneTest extends TestComponents {
                 .map(data -> new Object[]{data})
                 .toArray(Object[][]::new);
 
+
+
 //.stream():Turns your data list into a conveyor belt of rows.
 //
 //.filter(...):Drops any row where "execute" is not "Y".Only active rows pass through.
@@ -75,6 +72,17 @@ public class StandAloneTest extends TestComponents {
 //        matching the exact size of your active rows.
 
         //return new Object[][]{{data.get(0)}, {data.get(1)}}; //{"Gg56097@gmail.com","Abcd1234","IPHONE 13 PRO"} we are mentioning this two dimensional array as Object datatype bcz this datatype is universal and it can accpet any string,int,float.
+
+    }
+
+    @Test
+    public void githubChanges()
+    {
+        System.out.println("Today merging into newly create develop branch and then pulling and pushing code into it");
+        System.out.println("Writing this new line so as to commit to stg then push then other person will retrieve/pull it");
+        System.out.println("Writing this 1 new line so as to commit to stg then push then other person will retrieve/pull it");
+        System.out.println("Writing this 2 new line so as to commit to stg then push then other person will retrieve/pull it");
+        System.out.println("Writing this 3 new line so as to commit to stg then push then other person will retrieve/pull it");
 
     }
 
